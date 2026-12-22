@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-21T21:00:25.783Z",
+  "updated": "2026-12-22T21:00:28.261Z",
   "clients": {
     "90148085487": {
       "client": "LabFinder",
       "mode": "monthly",
       "limitHours": 37,
-      "trackedMs": 128100000,
+      "trackedMs": 151500000,
       "periodLabel": "December 2026",
       "monthStartISO": "2026-11-30",
       "monthEndISO": "2026-12-31",
-      "asOfISO": "2026-12-21",
-      "syncedAt": "2026-12-21T21:00:24.158Z"
+      "asOfISO": "2026-12-22",
+      "syncedAt": "2026-12-22T21:00:26.758Z"
     },
     "90148086172": {
       "client": "Guerrilla Charm",
@@ -20,8 +20,8 @@
       "periodLabel": "December 2026",
       "monthStartISO": "2026-11-30",
       "monthEndISO": "2026-12-31",
-      "asOfISO": "2026-12-21",
-      "syncedAt": "2026-12-21T21:00:24.516Z"
+      "asOfISO": "2026-12-22",
+      "syncedAt": "2026-12-22T21:00:27.057Z"
     },
     "90148088685": {
       "client": "Sullivan Healthcare",
@@ -31,19 +31,19 @@
       "periodLabel": "December 2026",
       "monthStartISO": "2026-11-30",
       "monthEndISO": "2026-12-31",
-      "asOfISO": "2026-12-21",
-      "syncedAt": "2026-12-21T21:00:24.859Z"
+      "asOfISO": "2026-12-22",
+      "syncedAt": "2026-12-22T21:00:27.391Z"
     },
     "90148090283": {
       "client": "RDU Law Firm",
       "mode": "monthly",
       "limitHours": 12,
-      "trackedMs": 28985110,
+      "trackedMs": 31085110,
       "periodLabel": "December 2026",
       "monthStartISO": "2026-11-30",
       "monthEndISO": "2026-12-31",
-      "asOfISO": "2026-12-21",
-      "syncedAt": "2026-12-21T21:00:25.181Z"
+      "asOfISO": "2026-12-22",
+      "syncedAt": "2026-12-22T21:00:27.664Z"
     },
     "90148090929": {
       "client": "Senexis AI",
@@ -53,8 +53,8 @@
       "periodLabel": "All time to date",
       "monthStartISO": "2026-11-30",
       "monthEndISO": "2026-12-31",
-      "asOfISO": "2026-12-21",
-      "syncedAt": "2026-12-21T21:00:25.373Z"
+      "asOfISO": "2026-12-22",
+      "syncedAt": "2026-12-22T21:00:27.865Z"
     },
     "90148091353": {
       "client": "TADA Cognitive Solutions",
@@ -64,8 +64,8 @@
       "periodLabel": "December 2026",
       "monthStartISO": "2026-11-30",
       "monthEndISO": "2026-12-31",
-      "asOfISO": "2026-12-21",
-      "syncedAt": "2026-12-21T21:00:25.579Z"
+      "asOfISO": "2026-12-22",
+      "syncedAt": "2026-12-22T21:00:28.063Z"
     },
     "90148626522": {
       "client": "Klayo",
@@ -75,8 +75,8 @@
       "periodLabel": "All time to date",
       "monthStartISO": "2026-11-30",
       "monthEndISO": "2026-12-31",
-      "asOfISO": "2026-12-21",
-      "syncedAt": "2026-12-21T21:00:25.783Z"
+      "asOfISO": "2026-12-22",
+      "syncedAt": "2026-12-22T21:00:28.261Z"
     }
   }
 }
